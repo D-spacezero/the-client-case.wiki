@@ -6,6 +6,6 @@
 
 ### :wrench: [Bouwen](https://github.com/D-spacezero/the-client-case/wiki/Bouwen)
 
-### :interrobang: [Testen](https://github.com/D-spacezero/)
+### :interrobang: [Testen](https://github.com/D-spacezero/the-client-case/wiki/Testen)
 
-### :gem: [Integreren](https://github.com/D-spacezero/)
+### :gem: [Integreren](https://github.com/D-spacezero/the-client-case/wiki/Integreren)
