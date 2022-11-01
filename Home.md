@@ -2,7 +2,7 @@
 
 ### :mag_right: [Analyse](https://github.com/D-spacezero/the-client-case/wiki/Analyse)
 
-### :clipboard: [Ontwerpen](https://github.com/D-spacezero/)
+### :clipboard: [Ontwerpen](https://github.com/D-spacezero/the-client-case/wiki/Ontwerpen)
 
 ### :wrench: [Bouwen](https://github.com/D-spacezero/)
 
