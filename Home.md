@@ -1,1 +1,11 @@
-Welcome to the the-client-case wiki!
+## Bekijk hieronder alle stappen van het project in de Development-lifecycle:
+
+### :mag_right: [Analyse](https://github.com/D-spacezero/)
+
+### :clipboard: [Ontwerpen](https://github.com/D-spacezero/)
+
+### :wrench: [Bouwen](https://github.com/D-spacezero/)
+
+### :interrobang: [Testen](https://github.com/D-spacezero/)
+
+### :gem: [Integreren](https://github.com/D-spacezero/)
