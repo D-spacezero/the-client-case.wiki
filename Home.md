@@ -4,7 +4,7 @@
 
 ### :clipboard: [Ontwerpen](https://github.com/D-spacezero/the-client-case/wiki/Ontwerpen)
 
-### :wrench: [Bouwen](https://github.com/D-spacezero/)
+### :wrench: [Bouwen](https://github.com/D-spacezero/the-client-case/wiki/Bouwen)
 
 ### :interrobang: [Testen](https://github.com/D-spacezero/)
 
