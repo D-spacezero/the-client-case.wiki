@@ -1,6 +1,6 @@
 ## Bekijk hieronder alle stappen van het project in de Development-lifecycle:
 
-### :mag_right: [Analyse](https://github.com/D-spacezero/)
+### :mag_right: [Analyse](https://github.com/D-spacezero/the-client-case/wiki/Analyse)
 
 ### :clipboard: [Ontwerpen](https://github.com/D-spacezero/)
 
