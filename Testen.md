@@ -1,0 +1,1 @@
+Testen gebeurt continue. Zoals ik bij het kopje bouwen zei. Alle veranderingen die ik in mode code maak worden elke save aangepast. Ik kan dus nooit per ongeluk lang doorwerken op iets dat eigelijk al stuk is.
